@@ -1,4 +1,4 @@
-#NeonFormat Attribute
+# NeonFormat Attribute
 
 The `NeonFormat` attribute allows TBytes properties or fields to be serialized in TBase64 format. In order to achieve that you must register a (new) custom serializer: `TBytesSerializer`.
 This feature is useful to output large chunck of data stored as 
