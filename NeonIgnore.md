@@ -1,6 +1,6 @@
 # NeonIgnore
 
-The  `**NeonIgnore**` attribute is used to mark a field (property) that should be ignored by **Neon** when serializing or deserializing a Delphi structure to or from JSON.
+The  `NeonIgnore` attribute is used to mark a field (property) that should be ignored by **Neon** when serializing or deserializing a Delphi structure to or from JSON.
 
 ```pascal
 TPerson = class
