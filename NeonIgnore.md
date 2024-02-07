@@ -5,7 +5,7 @@ The  `NeonIgnore` attribute is used to mark a field (property) that should be i
 ```pascal
 TPerson = class
   private
-    .....
+    // .....
   public
     property FirstName: string read FFirstName write FFirstName;
     property LastName: string read FLastName write FLastName;
