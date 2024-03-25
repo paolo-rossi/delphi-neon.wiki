@@ -2,8 +2,7 @@
 
 
 > [!TIP]
-> ### ${\textsf{\color{darkgreen}What problem does it solves}}$
-> When you have list of different types based on the JSON you read, the `NeonItemFactory` attribute lets you create different type of objects (without breaking the type compatibility of Delphi)
+> **${\textsf{\color{darkgreen}What problem does it solves}}$**: When you have list of different types based on the JSON you read, the `NeonItemFactory` attribute lets you create different type of objects (without breaking the type compatibility of Delphi)
 
 
 The `NeonItemFactory` attribute is used to (custom) create the items of a collection (array, list, dictionary, etc…), this gives Neon the feature to **support heterogeneous collections**.
@@ -87,8 +86,7 @@ type
 # The NeonFactory attribute
 
 > [!TIP]
-> ### ${\textsf{\color{darkgreen}What problem does it solves}}$
-> When you have to create a sub-object of a class based on the JSON, the `NeonFactory` attribute lets you create different type of objects (without breaking the type compatibility of Delphi)
+> **${\textsf{\color{darkgreen}What problem does it solves}}$**: When you have to create a sub-object of a class based on the JSON, the `NeonFactory` attribute lets you create different type of objects (without breaking the type compatibility of Delphi)
 
 The `NeonFactory` attribute is quite similar to the previous attribute`NeonItemFactory` but is used to signal Neon to create a sub-object of a class. Let see an example
 
