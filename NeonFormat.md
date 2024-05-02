@@ -1,9 +1,10 @@
 # NeonFormat Attribute
 
-The `NeonFormat` attribute allows TBytes properties or fields to be serialized in TBase64 format. In order to achieve that you must register a (new) custom serializer: `TBytesSerializer`.
-This feature is useful to output large chunck of data stored as 
+The `NeonFormat` attribute allows TBytes properties or fields to be serialized in Base64 format, this feature is useful to output large chunk of data stored as `TBytes` With **Neon v3.0.0** the format is completely customizable bacause you need to pass as parameter to the `NeonFormat` attribute is a string that you have to match in your custom serializer.
 
-By default TBytes are serialized by an array of bytes:
+In **Neon** there is a TBytes custom serializer ready to use (you must register the `TBytesSerializer` in the config), but `TBytesSerializer` is an example to extend or redo a custom format output for Delphi types.
+
+By default `TBytes` are serialized by an array of bytes:
 
 ``` delphi
 var b: TBytes;
@@ -34,7 +35,7 @@ In order to (selectively) switch to the native format even with the `TBytesSeria
 
 ``` delphi
 
-[NeonFormat(NeonFormat.Native)]
+[NeonFormat('native')]
 property Stuff: TBytes read FStuff write FStuff;
 
 Obj.Stuff := [5,12,6,55,30];
